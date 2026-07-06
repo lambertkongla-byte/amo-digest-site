@@ -1,0 +1,137 @@
+{
+  "id": "2026-W25",
+  "label": "Week 25 · mid–late June 2026",
+  "window": "mid–late Jun 2026",
+  "venues": 2,
+  "papers": [
+    {
+      "title": "Fermi gas of polar molecules in the Pauli-blocked regime",
+      "authors": "J. Lin, A. N. Carroll, P. Martin, … J. L. Bohn, J. Ye (JILA)",
+      "venue": "arXiv", "type": "arxiv", "id": "2606.14135", "link": "https://arxiv.org/abs/2606.14135",
+      "sf": "molecules", "highlight": "lead", "detailed": true,
+      "why": "First independent confirmation of the <b>Pauli-blocked regime with polar molecules</b> — a milestone toward deeply degenerate molecular gases in arbitrary geometries.",
+      "findings": "Fermionic KRb molecules were evaporated to well below the Fermi temperature in both 3D and quasi-2D geometries. Pauli suppression of elastic collisions was measured directly for the first time in a polar-molecule gas, and that same suppression capped the final temperature at roughly 25% of the Fermi temperature — most severely in quasi-2D.",
+      "motivation": "Polar-molecule quantum gases are a rich platform for correlated many-body physics, but exploiting them requires deeply degenerate samples in flexible trap geometries.",
+      "method": "Dipolar collisions drove evaporative cooling to degeneracy in a 3D harmonic trap and in mono- and bilayer 2D configurations; the Pauli blockade was inferred from collision-rate measurements."
+    },
+    {
+      "title": "Observation of anyonic thermodynamics and the generalized Pauli principle",
+      "authors": "F. Wei, C. Zhang, Z. Ye, D. Wang, B. Wang, X. Zhou, H. Yao (Peking University)",
+      "venue": "arXiv", "type": "arxiv", "id": "2606.19009", "link": "https://arxiv.org/abs/2606.19009",
+      "sf": "stats", "highlight": true, "detailed": true,
+      "why": "A long-elusive experimental realization of <b>generalized exclusion statistics</b> — measuring thermodynamic signatures that depart from both bosons and fermions.",
+      "findings": "A 1D strongly interacting gas was tuned to obey generalized exclusion statistics. The measured equation of state shows clear departures from Bose–Einstein and Fermi–Dirac behavior, with pressure and Tan-contact measurements independently validating the generalized Pauli principle.",
+      "motivation": "Fractional exchange statistics have been seen on many platforms, but generalized exclusion statistics and its thermodynamic signatures had not been directly observed.",
+      "method": "The team exploited the 1D mapping between dynamical (interaction) and statistical interactions, scanning interaction strength and temperature over a wide range to read off the anyonic equation of state."
+    },
+    {
+      "title": "Magneto-optical trapping of a metal hydride molecule",
+      "authors": "J. Dai, B. Riley, Q. Sun, D. Mitra, T. Zelevinsky (Columbia / Indiana)",
+      "venue": "PRL 136, 233403", "type": "journal", "id": "PRL · 10 Jun 2026", "link": "https://doi.org/10.1103/xy6y-kyhc",
+      "sf": "molecules", "highlight": true, "detailed": true,
+      "why": "A <b>3D MOT of calcium monohydride</b> — a concrete step toward optically trapped ultracold atomic hydrogen for precision physics.",
+      "findings": "The group trapped ~230 CaH molecules below one millikelvin in a radio-frequency MOT, with number limited by the beam source and predissociative loss. That predissociation could later become a controlled route to ultracold hydrogen atoms.",
+      "motivation": "Atomic hydrogen is the ideal precision-physics target but is very hard to cool directly; a laser-coolable precursor that can be dissociated is a workaround.",
+      "method": "Photons were scattered on an optical-cycling transition; a white-light slowing technique brought a cryogenic molecular beam near zero velocity for loading, with broadened cooling-laser frequencies capturing a wider velocity spread."
+    },
+    {
+      "title": "Digital programming of spin correlations in a fermionic lattice quantum simulator",
+      "authors": "Y. Kiefer, L. Fischer, Z. Zhu, K. Viebahn, T. Esslinger (ETH Zurich)",
+      "venue": "arXiv", "type": "arxiv", "id": "2606.13772", "link": "https://arxiv.org/abs/2606.13772",
+      "sf": "fermionic", "detailed": true,
+      "findings": "A hybrid analog-plus-digital scheme engineered target states with specific long-range spin correlations — including the correlation pattern of a Heisenberg chain — all from a single initial resource state.",
+      "motivation": "Analog simulators are highly controlled but have been limited to thermal ensembles or uncorrelated product states for initialization; deterministic preparation of strongly correlated fermionic states is a central open challenge.",
+      "method": "Collisional gates were applied to adiabatically prepared, filtered four-fermion singlet chains; correlations were read out via a gate sequence followed by singlet-pair measurements."
+    },
+    {
+      "title": "Optical creation of synthetic microgravity for quantum degenerate gases",
+      "authors": "C. LeDesma, K. Mehling, T. Rojo, M. Holland (JILA)",
+      "venue": "arXiv", "type": "arxiv", "id": "2606.14985", "link": "https://arxiv.org/abs/2606.14985",
+      "sf": "metrology", "detailed": true,
+      "findings": "Optically engineered force landscapes cancelled Earth's gravity to the milli-g level while keeping atoms continuously confined, enabling matter-wave beam splitting with arm separations of several hundred microns and a Bloch-band atom interferometer.",
+      "motivation": "Microgravity gives ultracold-atom experiments long interrogation times but has largely required drop towers, sounding rockets, or space labs.",
+      "method": "Dynamically painted optical dipole potentials generated the compensating force landscape, calibrated in situ via Bloch oscillations in a vertical optical lattice for precise residual-acceleration control."
+    },
+    {
+      "title": "Microscopy of cavity-induced density-wave ordering in ultracold gases",
+      "authors": "T. Bühler et al. (EPFL)",
+      "venue": "PRL 136, 143401", "type": "journal", "id": "PRL · cover", "link": "https://journals.aps.org/prl/",
+      "sf": "cavity", "detailed": false,
+      "topic": "Single-site imaging of self-organized density-wave order in a gas coupled to an optical cavity — at the intersection of cavity QED and quantum-gas microscopy. Featured on the issue cover."
+    },
+    {
+      "title": "Universal scaling and relaxation in decaying turbulence of Bose gases",
+      "authors": "—", "venue": "arXiv", "type": "arxiv", "id": "2606.18059", "link": "https://arxiv.org/abs/2606.18059",
+      "sf": "bec", "detailed": false,
+      "topic": "Universal scaling laws governing how turbulence decays and relaxes in a Bose gas."
+    },
+    {
+      "title": "Squeezed and non-classical collective motional states via stroboscopic Rydberg dressing",
+      "authors": "—", "venue": "arXiv", "type": "arxiv", "id": "2606.17849", "link": "https://arxiv.org/abs/2606.17849",
+      "sf": "rydberg", "detailed": false,
+      "topic": "Stroboscopic Rydberg dressing to generate squeezed and non-classical many-body motional states."
+    },
+    {
+      "title": "Adiabatic realization of anomalous Floquet topological systems",
+      "authors": "—", "venue": "arXiv", "type": "arxiv", "id": "2606.16942", "link": "https://arxiv.org/abs/2606.16942",
+      "sf": "topo", "detailed": false,
+      "topic": "An adiabatic route to preparing anomalous Floquet topological phases with driven ultracold atoms."
+    },
+    {
+      "title": "Programmable gauge-field textures with ultracold atoms in momentum space",
+      "authors": "—", "venue": "arXiv", "type": "arxiv", "id": "2606.15124", "link": "https://arxiv.org/abs/2606.15124",
+      "sf": "topo", "detailed": false,
+      "topic": "Momentum-space lattice engineering to imprint programmable synthetic gauge-field textures."
+    },
+    {
+      "title": "Adiabatic preparation of a fractional quantum Hall fluid by pumping atoms from a BEC",
+      "authors": "—", "venue": "arXiv", "type": "arxiv", "id": "2606.15951", "link": "https://arxiv.org/abs/2606.15951",
+      "sf": "topo", "detailed": false,
+      "topic": "A coherent pumping scheme to grow a fractional quantum Hall fluid out of a condensate reservoir."
+    },
+    {
+      "title": "Interaction-enabled topological pumping of Rydberg electrons",
+      "authors": "C. Huang, T. Chen, K. R. A. Hazzard, J. P. Covey, B. Gadway",
+      "venue": "arXiv", "type": "arxiv", "id": "2606.15126", "link": "https://arxiv.org/abs/2606.15126",
+      "sf": "rydberg", "detailed": false,
+      "topic": "Topological pumping of Rydberg electrons enabled by interactions."
+    },
+    {
+      "title": "Luttinger liquid parameters in one-dimensional Rydberg arrays",
+      "authors": "—", "venue": "arXiv", "type": "arxiv", "id": "2606.16128", "link": "https://arxiv.org/abs/2606.16128",
+      "sf": "rydberg", "detailed": false,
+      "topic": "Extracts Luttinger-liquid parameters characterizing 1D Rydberg-atom arrays."
+    },
+    {
+      "title": "Experimental realization of the complete seven-phase Anderson-localization landscape",
+      "authors": "—", "venue": "arXiv", "type": "arxiv", "id": "2606.14825", "link": "https://arxiv.org/abs/2606.14825",
+      "sf": "disorder", "detailed": false,
+      "topic": "Maps all seven phases of an Anderson-localization phase diagram in a controlled disordered system."
+    },
+    {
+      "title": "Trap-quenched matter-wave optics for dual-species lensing",
+      "authors": "—", "venue": "arXiv", "type": "arxiv", "id": "2606.14577", "link": "https://arxiv.org/abs/2606.14577",
+      "sf": "metrology", "detailed": false,
+      "topic": "Uses trap quenches as matter-wave lenses to collimate two atomic species at once — relevant to dual-species interferometry."
+    },
+    {
+      "title": "Josephson spectroscopy in a circular atomic tunnel junction",
+      "authors": "Y. Borysenko et al.", "venue": "arXiv", "type": "arxiv", "id": "2606.18706", "link": "https://arxiv.org/abs/2606.18706",
+      "sf": "metrology", "detailed": false,
+      "topic": "Josephson-effect spectroscopy in a ring-shaped atomic tunnel junction with acceleration-induced symmetry breaking (atomtronics)."
+    },
+    {
+      "title": "Instabilities of the continuous superradiant laser",
+      "authors": "B. Laburthe-Tolra, M. Robert-de-Saint-Vincent, B. Pasquiou",
+      "venue": "arXiv", "type": "arxiv", "id": "2606.21675", "link": "https://arxiv.org/abs/2606.21675",
+      "sf": "cavity", "detailed": false,
+      "topic": "Analyzes dynamical instabilities in continuously operated superradiant (active atomic) lasers."
+    },
+    {
+      "title": "Ultracold atomic lattice systems for simulating topological phases: a review",
+      "authors": "—", "venue": "arXiv", "type": "arxiv", "id": "2606.16598", "link": "https://arxiv.org/abs/2606.16598",
+      "sf": "topo", "detailed": false,
+      "topic": "A review of how optical-lattice platforms simulate topological phases of matter."
+    }
+  ]
+}
